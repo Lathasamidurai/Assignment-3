@@ -1,0 +1,45 @@
+Create Database shopping;
+Use Shopping;
+Create table Shopping_details(
+Product_name Varchar(50),
+Product_price Decimal(10,2)
+);
+Desc Shopping_details
+
+Insert into Shopping_details values
+('Iphone',100000.00),
+('Laptop',80000.00),
+('Headset',1500.00);
+Select * from Shopping_details;
+
+Output
+Product_name  Product_price
+Iphone        70000.00
+Laptop        80000.00
+Headset       1500.00
+
+Update Shopping_details Set Product_price = 85000.00 Where Product_name = 'Iphone'
+Select * from Shopping_details;
+
+Output
+Product_name  Product_price
+Iphone        85000.00
+Laptop        80000.00
+Headset       1500.00
+
+Alter table Shopping_detail Add Product_id int;
+Update shopping Set product_id = 1 Where product_name = 'Iphone';
+Update shopping Set product_id = 2 Where product_name = 'Laptop';
+Update shopping Set product_id = 3 Where product_name = 'Headset';
+Select * from Shopping_details;
+
+Final output
+Product_id  Product_name  Product_price
+1           Iphone        85000.00
+2           Laptop        80000.00
+3           Headset       1500.00
+
+
+
+
+
